@@ -1,18 +1,20 @@
+[react-form - v1.0.0](../README.md) / [MaskedField](../modules/MaskedField.md) / InputProps
+
 # Interface: InputProps
 
-[MaskedField](../wiki/MaskedField).InputProps
+[MaskedField](../modules/MaskedField.md).InputProps
 
 ## Table of contents
 
 ### Methods
 
-- [onChange](../wiki/MaskedField.InputProps#onchange)
+- [onChange](MaskedField.InputProps.md#onchange)
 
 ### Properties
 
-- [type](../wiki/MaskedField.InputProps#type)
-- [value](../wiki/MaskedField.InputProps#value)
-- [placeholder](../wiki/MaskedField.InputProps#placeholder)
+- [type](MaskedField.InputProps.md#type)
+- [value](MaskedField.InputProps.md#value)
+- [placeholder](MaskedField.InputProps.md#placeholder)
 
 ## Methods
 

@@ -1,18 +1,20 @@
+[react-form - v1.0.0](../README.md) / [TextField](../modules/TextField.md) / InputProps
+
 # Interface: InputProps
 
-[TextField](../wiki/TextField).InputProps
+[TextField](../modules/TextField.md).InputProps
 
 ## Table of contents
 
 ### Methods
 
-- [onChange](../wiki/TextField.InputProps#onchange)
+- [onChange](TextField.InputProps.md#onchange)
 
 ### Properties
 
-- [type](../wiki/TextField.InputProps#type)
-- [value](../wiki/TextField.InputProps#value)
-- [placeholder](../wiki/TextField.InputProps#placeholder)
+- [type](TextField.InputProps.md#type)
+- [value](TextField.InputProps.md#value)
+- [placeholder](TextField.InputProps.md#placeholder)
 
 ## Methods
 

@@ -1,6 +1,8 @@
+[react-form - v1.0.0](../README.md) / [NumberField](../modules/NumberField.md) / Component
+
 # Interface: Component
 
-[NumberField](../wiki/NumberField).Component
+[NumberField](../modules/NumberField.md).Component
 
 ## Callable
 
@@ -18,7 +20,7 @@
 
 | Name | Type |
 | :------ | :------ |
-| `props` | [`Props`](../wiki/NumberField.Props)<`Name`\> |
+| `props` | [`Props`](NumberField.Props.md)<`Name`\> |
 
 #### Returns
 

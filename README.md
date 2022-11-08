@@ -1,30 +1,32 @@
+react-form - v1.0.0
+
 # react-form - v1.0.0
 
 ## Table of contents
 
 ### Functions
 
-- [AutocompleteField](../wiki/Home#autocompletefield)
-- [MaskedField](../wiki/Home#maskedfield)
-- [NumberField](../wiki/Home#numberfield)
-- [TextField](../wiki/Home#textfield)
-- [useForm](../wiki/Home#useform)
+- [AutocompleteField](README.md#autocompletefield)
+- [MaskedField](README.md#maskedfield)
+- [NumberField](README.md#numberfield)
+- [TextField](README.md#textfield)
+- [useForm](README.md#useform)
 
 ### Namespaces
 
-- [AutocompleteField](../wiki/AutocompleteField)
-- [MaskedField](../wiki/MaskedField)
-- [NumberField](../wiki/NumberField)
-- [TextField](../wiki/TextField)
+- [AutocompleteField](modules/AutocompleteField.md)
+- [MaskedField](modules/MaskedField.md)
+- [NumberField](modules/NumberField.md)
+- [TextField](modules/TextField.md)
 
 ### Type Aliases
 
-- [AbstractData](../wiki/Home#abstractdata)
+- [AbstractData](README.md#abstractdata)
 
 ### Interfaces
 
-- [FieldProps](../wiki/FieldProps)
-- [FieldChangeEvent](../wiki/FieldChangeEvent)
+- [FieldProps](interfaces/FieldProps.md)
+- [FieldChangeEvent](interfaces/FieldChangeEvent.md)
 
 ## Functions
 
@@ -34,9 +36,9 @@
 
 A component for helping the user make a selection by entering some text and choosing from among a list of options.
 
-The user's text input is received by [displayValueForOption](../wiki/AutocompleteField.Props#displayvalueforoption) parameter.
-The options to be displayed are determined using [optionsBuilder](../wiki/AutocompleteField.Props#optionsbuilder)
-and rendered with [optionComponent](../wiki/AutocompleteField.Props#optioncomponent).
+The user's text input is received by [displayValueForOption](interfaces/AutocompleteField.Props.md#displayvalueforoption) parameter.
+The options to be displayed are determined using [optionsBuilder](interfaces/AutocompleteField.Props.md#optionsbuilder)
+and rendered with [optionComponent](interfaces/AutocompleteField.Props.md#optioncomponent).
 
 **`Example`**
 
@@ -94,7 +96,7 @@ const optionsBuilder = (editingValue: string) => {
 
 | Name | Type |
 | :------ | :------ |
-| `props` | [`Props`](../wiki/AutocompleteField.Props)<`Name`, `Option`\> |
+| `props` | [`Props`](interfaces/AutocompleteField.Props.md)<`Name`, `Option`\> |
 
 #### Returns
 
@@ -108,8 +110,8 @@ ___
 
 A component for helping the user entering some text by configured mask.
 
-Input pattern is determined by [mask](../wiki/MaskedField.Props#mask) parameter.
-The user's text input is controlled by [source](../wiki/MaskedField.Props#source) parameter.
+Input pattern is determined by [mask](interfaces/MaskedField.Props.md#mask) parameter.
+The user's text input is controlled by [source](interfaces/MaskedField.Props.md#source) parameter.
 
 #### Type parameters
 
@@ -121,7 +123,7 @@ The user's text input is controlled by [source](../wiki/MaskedField.Props#source
 
 | Name | Type |
 | :------ | :------ |
-| `props` | [`Props`](../wiki/MaskedField.Props)<`Name`\> |
+| `props` | [`Props`](interfaces/MaskedField.Props.md)<`Name`\> |
 
 #### Returns
 
@@ -145,7 +147,7 @@ Number field component
 
 | Name | Type |
 | :------ | :------ |
-| `props` | [`Props`](../wiki/NumberField.Props)<`Name`\> |
+| `props` | [`Props`](interfaces/NumberField.Props.md)<`Name`\> |
 
 #### Returns
 
@@ -169,7 +171,7 @@ Text field component
 
 | Name | Type |
 | :------ | :------ |
-| `props` | [`Props`](../wiki/TextField.Props)<`Name`\> |
+| `props` | [`Props`](interfaces/TextField.Props.md)<`Name`\> |
 
 #### Returns
 
@@ -198,7 +200,7 @@ return (
 
 | Name | Type |
 | :------ | :------ |
-| `Data` | extends [`AbstractData`](../wiki/Home#abstractdata) = [`AbstractData`](../wiki/Home#abstractdata) |
+| `Data` | extends [`AbstractData`](README.md#abstractdata) = [`AbstractData`](README.md#abstractdata) |
 
 #### Parameters
 

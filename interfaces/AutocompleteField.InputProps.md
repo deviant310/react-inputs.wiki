@@ -1,6 +1,8 @@
+[react-form - v1.0.0](../README.md) / [AutocompleteField](../modules/AutocompleteField.md) / InputProps
+
 # Interface: InputProps
 
-[AutocompleteField](../wiki/AutocompleteField).InputProps
+[AutocompleteField](../modules/AutocompleteField.md).InputProps
 
 Autocomplete field input props interface
 
@@ -8,13 +10,13 @@ Autocomplete field input props interface
 
 ### Methods
 
-- [onChange](../wiki/AutocompleteField.InputProps#onchange)
+- [onChange](AutocompleteField.InputProps.md#onchange)
 
 ### Properties
 
-- [type](../wiki/AutocompleteField.InputProps#type)
-- [value](../wiki/AutocompleteField.InputProps#value)
-- [placeholder](../wiki/AutocompleteField.InputProps#placeholder)
+- [type](AutocompleteField.InputProps.md#type)
+- [value](AutocompleteField.InputProps.md#value)
+- [placeholder](AutocompleteField.InputProps.md#placeholder)
 
 ## Methods
 
