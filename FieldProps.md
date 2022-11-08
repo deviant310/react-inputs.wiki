@@ -1,5 +1,3 @@
-[react-form - v1.0.0](../README.md) / FieldProps
-
 # Interface: FieldProps<Name\>
 
 Base field props interface
@@ -14,20 +12,20 @@ Base field props interface
 
 - **`FieldProps`**
 
-  ↳ [`Props`](AutocompleteField.Props.md)
+  ↳ [`Props`](../wiki/AutocompleteField.Props)
 
-  ↳ [`Props`](MaskedField.Props.md)
+  ↳ [`Props`](../wiki/MaskedField.Props)
 
-  ↳ [`Props`](NumberField.Props.md)
+  ↳ [`Props`](../wiki/NumberField.Props)
 
-  ↳ [`Props`](TextField.Props.md)
+  ↳ [`Props`](../wiki/TextField.Props)
 
 ## Table of contents
 
 ### Properties
 
-- [name](FieldProps.md#name)
-- [label](FieldProps.md#label)
+- [name](../wiki/FieldProps#name)
+- [label](../wiki/FieldProps#label)
 
 ## Properties
 

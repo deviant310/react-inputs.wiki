@@ -1,17 +1,15 @@
-[react-form - v1.0.0](../README.md) / NumberField
-
 # Namespace: NumberField
 
 ## Table of contents
 
 ### Interfaces
 
-- [Component](../interfaces/NumberField.Component.md)
-- [Props](../interfaces/NumberField.Props.md)
+- [Component](../wiki/NumberField.Component)
+- [Props](../wiki/NumberField.Props)
 
 ### Type Aliases
 
-- [InputProps](NumberField.md#inputprops)
+- [InputProps](../wiki/NumberField#inputprops)
 
 ## Type Aliases
 

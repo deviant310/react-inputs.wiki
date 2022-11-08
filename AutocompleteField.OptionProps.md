@@ -1,8 +1,6 @@
-[react-form - v1.0.0](../README.md) / [AutocompleteField](../modules/AutocompleteField.md) / OptionProps
-
 # Interface: OptionProps<Data\>
 
-[AutocompleteField](../modules/AutocompleteField.md).OptionProps
+[AutocompleteField](../wiki/AutocompleteField).OptionProps
 
 Autocomplete field option props interface
 
@@ -16,12 +14,12 @@ Autocomplete field option props interface
 
 ### Properties
 
-- [data](AutocompleteField.OptionProps.md#data)
-- [role](AutocompleteField.OptionProps.md#role)
+- [data](../wiki/AutocompleteField.OptionProps#data)
+- [role](../wiki/AutocompleteField.OptionProps#role)
 
 ### Methods
 
-- [onClick](AutocompleteField.OptionProps.md#onclick)
+- [onClick](../wiki/AutocompleteField.OptionProps#onclick)
 
 ## Properties
 

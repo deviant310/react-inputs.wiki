@@ -1,5 +1,3 @@
-[react-form - v1.0.0](../README.md) / FieldChangeEvent
-
 # Interface: FieldChangeEvent<Name, Value\>
 
 ## Type parameters
