@@ -2,6 +2,13 @@
 
 - [Home](../wiki/Home)
 
+### Functions
+
+- [AutocompleteField](../wiki/AutocompleteField)
+- [MaskedField](../wiki/MaskedField)
+- [NumberField](../wiki/NumberField)
+- [TextField](../wiki/TextField)
+
 ### Namespaces
 
 - [AutocompleteField](../wiki/AutocompleteField)
